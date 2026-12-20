@@ -761,7 +761,8 @@
 	},
 	{
 		"domain": "civi.br",
-		"created": "19990914"
+		"created": "19990914",
+		"deleted": "20261219"
 	},
 	{
 		"domain": "claretianas.br",
@@ -1358,11 +1359,13 @@
 	},
 	{
 		"domain": "facsantana.br",
-		"created": "19990914"
+		"created": "19990914",
+		"deleted": "20261219"
 	},
 	{
 		"domain": "facsantanna.br",
-		"created": "19990914"
+		"created": "19990914",
+		"deleted": "20261219"
 	},
 	{
 		"domain": "facsaoluis.br",
@@ -1426,11 +1429,13 @@
 	},
 	{
 		"domain": "faculdadesantana.br",
-		"created": "19990914"
+		"created": "19990914",
+		"deleted": "20261219"
 	},
 	{
 		"domain": "faculdadesantanna.br",
-		"created": "19990914"
+		"created": "19990914",
+		"deleted": "20261219"
 	},
 	{
 		"domain": "faculdadesaoluis.br",
@@ -3446,11 +3451,13 @@
 	},
 	{
 		"domain": "santana.br",
-		"created": "19990914"
+		"created": "19990914",
+		"deleted": "20261219"
 	},
 	{
 		"domain": "santanna.br",
-		"created": "19961022"
+		"created": "19961022",
+		"deleted": "20261219"
 	},
 	{
 		"domain": "santarita.br",
@@ -4498,7 +4505,8 @@
 	},
 	{
 		"domain": "unisan.br",
-		"created": "19990914"
+		"created": "19990914",
+		"deleted": "20261219"
 	},
 	{
 		"domain": "unisanta.br",
@@ -4506,11 +4514,13 @@
 	},
 	{
 		"domain": "unisantana.br",
-		"created": "19990914"
+		"created": "19990914",
+		"deleted": "20261219"
 	},
 	{
 		"domain": "unisantanna.br",
-		"created": "19990914"
+		"created": "19990914",
+		"deleted": "20261219"
 	},
 	{
 		"domain": "unisantos.br",

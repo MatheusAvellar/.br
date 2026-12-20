@@ -222,6 +222,11 @@ figure img {
 #toc li {
 	margin-left: 0.75rem;
 }
+#atualizacoes-lista > li {
+	list-style: none;
+	text-indent: -1.75rem;
+	margin-bottom: 0.5rem;
+}
 
 @media screen and (max-width: 775px) {
 	.chartjs {
